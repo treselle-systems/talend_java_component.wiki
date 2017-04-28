@@ -1,1 +1,1 @@
-we discussed about creating n number of dynamic Jasper reports integrating Java components.
+In this blog, we discussed about creating n number of dynamic Jasper reports integrating Java components.
